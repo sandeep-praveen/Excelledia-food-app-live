@@ -1,0 +1,57 @@
+{
+  "app": {
+    "title": "تطبيق الطعام",
+    "brand": "🍽️ تطبيق الطعام"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "email": "البريد الإلكتروني",
+    "confirm_password": "تأكيد كلمة المرور",
+    "login_failed": "فشل تسجيل الدخول. حاول مرة أخرى.",
+    "registration_failed": "فشل إنشاء الحساب. حاول مرة أخرى.",
+    "invalid_credentials": "بيانات اعتماد غير صحيحة",
+    "username_required": "اسم المستخدم يجب أن يكون 3 أحرف على الأقل",
+    "email_invalid": "يرجى إدخال عنوان بريد إلكتروني صالح",
+    "password_min": "كلمة المرور يجب أن تكون 6 أحرف على الأقل",
+    "passwords_mismatch": "كلمات المرور غير متطابقة",
+    "no_account": "ليس لديك حساب؟",
+    "have_account": "لديك حساب بالفعل؟"
+  },
+  "navigation": {
+    "cart": "السلة",
+    "logout": "تسجيل الخروج",
+    "home": "الرئيسية",
+    "continue_shopping": "متابعة التسوق",
+    "start_shopping": "ابدأ التسوق"
+  },
+  "dishes": {
+    "all": "الكل",
+    "veg": "نباتي",
+    "nonveg": "غير نباتي",
+    "add_to_cart": "إضافة للسلة",
+    "customizations_available": "✨ تخصيصات متاحة",
+    "calories": "سعرة",
+    "no_dishes": "لم يتم العثور على أطباق للفلتر المحدد"
+  },
+  "cart": {
+    "title": "🛒 السلة",
+    "empty": "السلة فارغة",
+    "addons": "إضافات:",
+    "total": "المجموع",
+    "checkout": "الدفع",
+    "clear_cart": "إفراغ السلة",
+    "remove": "🗑️ حذف",
+    "item_total": "إجمالي العنصر"
+  },
+  "common": {
+    "loading": "جاري التحميل..."
+  },
+  "toast": {
+    "added_to_cart": "تمت الإضافة إلى السلة! 🛒",
+    "removed_from_cart": "تم حذف العنصر من السلة ❌",
+    "payment_process": "جاري عملية الدفع 💳"
+  }
+}

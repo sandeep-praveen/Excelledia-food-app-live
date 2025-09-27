@@ -1,0 +1,57 @@
+{
+  "app": {
+    "title": "FoodApp",
+    "brand": "🍽️ FoodApp"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "username": "Username",
+    "password": "Password",
+    "email": "Email",
+    "confirm_password": "Confirm Password",
+    "login_failed": "Login failed. Please try again.",
+    "registration_failed": "Registration failed. Please try again.",
+    "invalid_credentials": "Invalid credentials",
+    "username_required": "Username must be at least 3 characters long",
+    "email_invalid": "Please enter a valid email address",
+    "password_min": "Password must be at least 6 characters long",
+    "passwords_mismatch": "Passwords do not match",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?"
+  },
+  "navigation": {
+    "cart": "Cart",
+    "logout": "Logout",
+    "home": "Home",
+    "continue_shopping": "Continue Shopping",
+    "start_shopping": "Start Shopping"
+  },
+  "dishes": {
+    "all": "All",
+    "veg": "Vegetarian",
+    "nonveg": "Non-Vegetarian",
+    "add_to_cart": "Add to Cart",
+    "customizations_available": "✨ Customizations available",
+    "calories": "cal",
+    "no_dishes": "No dishes found for selected filter"
+  },
+  "cart": {
+    "title": "🛒 Cart",
+    "empty": "Your cart is empty",
+    "addons": "Addons:",
+    "total": "Total",
+    "checkout": "Checkout",
+    "clear_cart": "Clear Cart",
+    "remove": "🗑️ Remove",
+    "item_total": "Item Total"
+  },
+  "common": {
+    "loading": "Loading..."
+  },
+  "toast": {
+    "added_to_cart": "Added to cart! 🛒",
+    "removed_from_cart": "Item removed from cart ❌",
+    "payment_process": "Processing payment... 💳"
+  }
+}
